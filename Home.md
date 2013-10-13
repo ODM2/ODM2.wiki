@@ -10,7 +10,7 @@ View the full ODM2 proposal.
 
 ## Overview
 
-![SOA - Information Model](doc/images/informationmodel.jpg) We are working to develop a community information model and supporting software to extend interoperability of spatially discrete, feature based earth observations derived from sensors and samples and improve the capture, sharing, and archival these data. This information model, called ODM2, is being designed from a general perspective, with extensibility for achieving interoperability across multiple disciplines and systems that support publication of earth observations.
+![SOA - Information Model](https://github.com/UCHIC/ODM2/doc/images/informationmodel.jpg) We are working to develop a community information model and supporting software to extend interoperability of spatially discrete, feature based earth observations derived from sensors and samples and improve the capture, sharing, and archival these data. This information model, called ODM2, is being designed from a general perspective, with extensibility for achieving interoperability across multiple disciplines and systems that support publication of earth observations.
 
  
 Several geoscience cyberinfrastructures use a services oriented architecture (SOA). The information model is central to SOA and specifies the information requirements and semantics of data encodings for storage and transfer of data and metadata. A common information model enables interoperability among data server, client, and catalog components of the SOA.
