@@ -4,7 +4,7 @@ ODM2 is an information model for spatially discrete, feature-based earth observa
 * [Example Information Models](wiki/Example Information Models)
 * [ODM2 Development Approach](wiki/Development Approach)
 * [Linking Observations to the Geo Environment](wiki/Linking Observations to the Geo Environment)
-* Software Supporting ODM2
+* [Software Supporting ODM2](wiki/Software Supporting ODM2)
 
 View the [ODM2 Proposal](https://github.com/UCHIC/ODM2/raw/master/doc/ODM2_Proposal.pdf).
 
