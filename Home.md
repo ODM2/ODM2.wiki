@@ -1,3 +1,5 @@
+# Project Description
+
 ODM2 is an information model for spatially discrete, feature-based earth observations that is integrative and extensible and aimed at data interoperability.
 
 * Rationale
