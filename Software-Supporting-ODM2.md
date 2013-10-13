@@ -1,0 +1,1 @@
+Data capture is a critical point in the data life cycle. We are also developing tools to support, aid, and encourage reliance on the ODM2 information model during collection and analysis to ensure that the information model enhances scientists’ ability to work with data during analysis and at the same time capture metadata critical for later sharing and publication. 
