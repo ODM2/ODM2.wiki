@@ -18,7 +18,7 @@ Several geoscience cyberinfrastructures use a services oriented architecture (SO
 This multidisciplinary, community-focused effort aims to build consensus about the elements of the ODM2 information model, conceptual implementations that specify schemas for both data storage and communication, and prototype physical implementations using diverse data use cases from existing repositories and observatories to demonstrate how this advanced information model can support federation of earth observations data across multiple data publication systems within the geosciences.
 
 * Look at the Documentation for ODM2 users and developers
-* Submit issues and feature requests via the Issue Tracker
+* Submit issues and feature requests via the [Issue Tracker](https://github.com/UCHIC/ODM2/issues)
 
 ## Sponsors
 
