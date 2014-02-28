@@ -12,7 +12,7 @@ ODM2 inherits extensively from ODM 1.1.1, which was developed as part of the Con
 ### ODM2Core Entities ###
 The following are entities in the [ODM2 Core schema](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Core.html):
 
-* [Actions](core_actions.md) - Actions are performed by people and may have a result.
+* [Actions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_actions.md) - Actions are performed by people and may have a result.
 * [Datasets](core_datasets.md) - Enables grouping of results into a larger dataset.
 * [Directives](core_directives.md) - The reason(s) for which an action was taken.
 * [Methods](core_methods.md) - The procedure used to perform an action.
