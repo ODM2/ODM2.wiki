@@ -56,7 +56,7 @@ The following are articles that describe best practices for using ODM2:
 * [Preparing Variable information](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_preparingvariableinformation.md)
 * [Handling dates and times](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_handlingdatesandtimes.md)
 * [Use of NoData values](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_nodatavalues.md)
-* [Encode data reported as trace concentration](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_traceconcentrations.bp)
+* [Encode data reported as trace concentration](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_traceconcentrations.md)
 * [Encode data for co-located sensors](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_co-locatedsensors.md)
 * [Encode data for which the exact date is unknown](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_unknowndates.md)
 
