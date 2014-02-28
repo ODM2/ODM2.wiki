@@ -34,7 +34,7 @@ The following are extensions to the ODM2 Core:
 * [Annotations](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_annotations.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Annotations.html)) - Data qualifying comments and annotations on other entities.
 * [Equipment](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_equipment.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Equipment.html)) - Information for managing sampling or laboratory equipment.
 * Controlled Vocabulary ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2CV.html)) - Entities for enforcing CVs.
-* ExtensionProperties ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Extension.html)) - A general extensibility mechanism for ODM2 (adding new attributes).
+* ExtensionProperties ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExtensionProperties.html)) - A general extensibility mechanism for ODM2 (adding new attributes).
 * External Identifiers ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExternalIdentifers.html)) - Linking entities in ODM2 to external repositories.
 * Provenance ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Provenance.html)) - Information about versions and provenance.
 * [Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_results.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Results.html)) - Values for observation results.
