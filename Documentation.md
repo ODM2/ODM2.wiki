@@ -14,7 +14,6 @@ The following are entities in the [ODM2 Core schema](http://uchic.github.io/ODM2
 
 * [Actions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_actions.md) - Actions are performed by people and may have a result.
 * [Datasets](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_datasets.md) - Enables grouping of results into a larger dataset.
-* [Directives](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_directives.md) - The reason(s) for which an action was taken.
 * [Methods](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_methods.md) - The procedure used to perform an action.
 * [Organizations](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_organizations.md) - A group of people.
 * [People](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_people.md) - Individuals that perform actions.
@@ -37,9 +36,9 @@ The following are extensions to the ODM2 Core:
 * [Data Quality](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_dataquality.md) (Schema Diagram) - Information about the quality of observations.
 * ExtensionProperties ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExtensionProperties.html)) - A general extensibility mechanism for ODM2 (adding new attributes).
 * External Identifiers ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExternalIdentifers.html)) - Linking entities in ODM2 to external repositories.
+* [LabAnalyses](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_labanalyses.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Samples.html)) - Information for managing ex situ, sample-based data.
 * Provenance ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Provenance.html)) - Information about versions and provenance.
 * [Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_results.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Results.html)) - Values for observation results.
-* Samples ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Samples.html)) - Information for managing ex situ, sample-based data.
 * [Sampling Features](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_samplingfeatures.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2SamplingFeatures.html)) - Information about sampling features on which observations are made.
 * Sensors ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Sensors.html)) - Information about sensors and in situ sampling equipment.
 
