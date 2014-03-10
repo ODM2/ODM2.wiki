@@ -2,7 +2,7 @@ This page is for posting files and links to HydroServer related presentations an
 
 ## Presentations
 
-Horsburgh, J.S., A.K. Aufdenkampe, K.A. Lehnert, E. Mayorga, D.G. Tarboton, I. Zaslavsky, D.W. Valentine, T. Whitenack (2013). Extending the interoperability of sensor and sample based earth observations using a community information model (Invited), Abstract H11E-1197 presented at the 2013 AGU Fall Meeting, San Francisco, CA, 9-13 December. [PDF File](https://github.com/UCHIC/ODM2/raw/master/doc/ODM_Poster_AKA_4-17-2013.pdf)
+Horsburgh, J.S., A.K. Aufdenkampe, K.A. Lehnert, E. Mayorga, D.G. Tarboton, I. Zaslavsky, D.W. Valentine, T. Whitenack (2013). Extending the interoperability of sensor and sample based earth observations using a community information model (Invited), Abstract H11E-1197 presented at the 2013 AGU Fall Meeting, San Francisco, CA, 9-13 December. 
 
 Horsburgh, J. S., A. K. Aufdenkampe, K. Lehnert, E. Mayorga, D. Tarboton, I. Zaslavsky, and D. Valentine (2013). ODM2: Developing a community information model and supporting software to extend interoperability of sensor and sample based earth observations, Presented at: CUAHSI Conference on Hydroinformatics and Modeling, Logan, UT, July 2013. 
 
