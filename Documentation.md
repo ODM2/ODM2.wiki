@@ -45,6 +45,7 @@ The following are extensions to the ODM2 Core:
 ### Additional Concepts ###
 The following are additional concepts that are important.
 
+* [Controlled Vocabularies: Approach, validation, web hosting](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/concept_controlledvocabs.md)
 * Geography, location, and spatial offsets
 * Support, Spacing, and Extent
 * ...
