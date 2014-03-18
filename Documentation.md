@@ -61,7 +61,11 @@ The following are articles that describe best practices for using ODM2:
 * [Encode data for co-located sensors](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_co-locatedsensors.md)
 * [Encode data for which the exact date is unknown](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/bp_unknowndates.md)
 
-###  Project WIKI ###
+### New Features of ODM2 ###
+
+We are compiling a brief description of new features of ODM2 to answer the question: ["What can I do now that I couldn't do with ODM 1.1.1?"](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/odm2_newfeatures.md)
+
+### Project WIKI ###
 For more information about the project, visit the [wiki](https://github.com/UCHIC/ODM2/wiki). 
 
 ### View Diagrams of the ODM2 Schema ###
