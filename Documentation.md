@@ -18,7 +18,7 @@ The following are entities in the [ODM2 Core schema](http://uchic.github.io/ODM2
 * [Methods](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_methods.md) - The procedure used to perform an action.
 * [Organizations](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_organizations.md) - A group of people.
 * [People](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_people.md) - Individuals that perform actions.
-* [Quality Control Levels](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_qualitycontrollevels.md) - Levels to which data have been quality controlled.
+* [Processing Levels](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_processinglevels.md) - Levels to which data have been quality controlled.
 * [Related Actions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_relatedactions.md) - Enables specifying relationships among Actions (e.g., workflows, etc.)
 * [Related Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_relatedresults.md) - Enables specifying relationships among results.
 * [Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_results.md) - The result of an action.
