@@ -14,7 +14,7 @@ The following are entities in the [ODM2 Core schema](http://uchic.github.io/ODM2
 
 * [Actions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_actions.md) - Actions are performed by people and may have a result.
 * [Datasets](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_datasets.md) - Enables grouping of results into a larger dataset.
-* [FeatureActionResult](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_featureactionresult.md) - Provides flexible linkage between Actions, SamplingFeatures and Results.
+* [FeatureActions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_featureactions.md) - Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed.
 * [Methods](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_methods.md) - The procedure used to perform an action.
 * [Organizations](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_organizations.md) - A group of people.
 * [People](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_people.md) - Individuals that perform actions.
