@@ -33,14 +33,13 @@ The following are extensions to the ODM2 Core:
 * [Annotations](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_annotations.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Annotations.html)) - Data qualifying comments and annotations on other entities.
 * Controlled Vocabulary ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2CV.html)) - Entities for enforcing CVs.
 * [Data Quality](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_dataquality.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2DataQuality.html)) - Information about the quality of observations.
-* [Equipment](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_equipment.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Equipment.html)) - Information for managing sampling or laboratory equipment.
+* [Equipment](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_equipment.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Equipment.html)) - Information for managing field sensors, sampling, or laboratory equipment.
 * ExtensionProperties ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExtensionProperties.html)) - A general extensibility mechanism for ODM2 (adding new attributes).
 * External Identifiers ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2ExternalIdentifers.html)) - Linking entities in ODM2 to external repositories.
 * LabAnalyses ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2LabAnalyses.html)) - Information for managing ex situ, sample-based data.
 * [Provenance](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_provenance.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Provenance.html)) - Information about versions and provenance.
 * [Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_results.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Results.html)) - Values for observation results.
 * [Sampling Features](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/ext_samplingfeatures.md) ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2SamplingFeatures.html)) - Information about sampling features on which observations are made.
-* Sensors ([Schema Diagram](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Sensors.html)) - Information about sensors and in situ sampling equipment.
 
 ### Additional Concepts ###
 The following are additional concepts that are important.
