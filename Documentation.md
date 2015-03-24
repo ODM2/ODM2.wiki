@@ -20,7 +20,6 @@ The following are entities in the [ODM2 Core schema](http://uchic.github.io/ODM2
 * [People](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_people.md) - Individuals that perform actions.
 * [Processing Levels](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_processinglevels.md) - Levels to which data have been quality controlled.
 * [Related Actions](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_relatedactions.md) - Enables specifying relationships among Actions (e.g., workflows, etc.)
-* [Related Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_relatedresults.md) - Enables specifying relationships among results.
 * [Results](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_results.md) - The result of an action.
 * [Sampling Features](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_samplingfeatures.md) - Where or on what an action was performed.
 * [Taxonomic Classifiers](https://github.com/UCHIC/ODM2/blob/master/doc/ODM2Docs/core_taxonomicclassifiers.md) - Terms for classifying results.
