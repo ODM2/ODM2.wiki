@@ -2,10 +2,10 @@ While cyberinfrastructure systems within the geosciences have increased the avai
 
 In the simple depiction of the information model used by the CUAHSI HIS (shown below), an organization operates a network of monitoring sites. At each monitoring site a number of variables are measured. For each measured variable there is a time series of data values. A data series is made up of individual, time-indexed values that are each characterized by location (where the observation was collected), time (when the observation was collected), and variable (what the observation represents). This information model works well with sensor based observations and simpler sample-based observations.
 
-<p align="center"><img src="https://github.com/UCHIC/ODM2/raw/master/doc/images/his_informationmodel.jpg"><p>
+<p align="center"><img src="https://github.com/ODM2/ODM2/raw/master/doc/images/his_informationmodel.jpg"><p>
 
 The EarthChem system uses a different information model (shown below) for sample-based data. Observed values result from analysis of samples. Analyses depend on sample preparation methods, etc.
 
-<p align="center"><img src="https://github.com/UCHIC/ODM2/raw/master/doc/images/earthchem_informationmodel.jpg"><p>
+<p align="center"><img src="https://github.com/ODM2/ODM2/raw/master/doc/images/earthchem_informationmodel.jpg"><p>
 
 ODM2 is aimed at extending interoperability of discrete, feature based earth observations derived from sensors and samples and improve the capture, sharing, and archival these data. This, in turn, will make data more accessible - ODM2 is one of the building blocks needed to make data from multiple systems easier to find, integrate, and interpret, which is required in many of today’s broad, multidisciplinary, multi-media research studies aimed at solving society’s grand challenges.
