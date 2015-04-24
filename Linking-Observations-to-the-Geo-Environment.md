@@ -2,4 +2,4 @@ One of the limitations of earlier versions of ODM is that only point-based obser
 
 The figure below shows an example for streamflow observations. The observations are made at a streamflow gage that is a point. However, even though the observations are made at a point location they could be considered to be representative of the stream cross section at the gage, the stream reach upstream of the gage, or the entire catchment area upstream of the gage. These real world features represent "features of interest" that are the real world features whose properties the observations are measuring. "Features of interest" and "sampling features" are concepts from the Open Geospatial Consortium's (OGC) Observations & Measurements standard that we are considering as the basis for ODM2's feature model.
 
-<p align="center"><img src="https://github.com/UCHIC/ODM2/raw/master/doc/images/odm2featuremodel.jpg"</p>
+<p align="center"><img src="https://github.com/ODM2/ODM2/raw/master/doc/images/odm2featuremodel.jpg"</p>
