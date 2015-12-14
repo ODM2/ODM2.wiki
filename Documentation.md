@@ -70,3 +70,7 @@ For more information about the project, visit the [wiki](https://github.com/ODM2
 HTML-based diagrams for the current version of the ODM2 schema are at:
 
 * [Current Version](http://ODM2.github.io/ODM2/schemas/ODM2_Current/)
+
+### References ###
+
+See a full list of [ODM2 related references](https://github.com/ODM2/ODM2/wiki/References).
