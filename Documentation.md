@@ -7,7 +7,7 @@ The next version of the Observations Data Model.
 
 ODM2 is organized with a "core" schema and multiple "extension" schemas that extend the functionality of the core. The following sections cover some overarching concepts for ODM2 and then focus on specific entities within the ODM2 Core schema and ODM2's extension schemas.
 
-ODM2 inherits extensively from ODM 1.1.1, which was developed as part of the Consortium of Universities for the Advancement of Hydrologic Science, Inc. (CUAHSI) Hydrologic Information System (HIS) project. ODM2 also inherits features from the Open Geospatial Consortium (OGC) Observations & Measurements (O&M) standard. 
+ODM2 inherits extensively from ODM 1.1.1, which was developed as part of the Consortium of Universities for the Advancement of Hydrologic Science, Inc. (CUAHSI) Hydrologic Information System (HIS) project ([Horsburgh et al., 2008; Horsburgh and Tarboton, 2008](https://github.com/ODM2/ODM2/wiki/References)). ODM2 also inherits features from the Open Geospatial Consortium (OGC) Observations & Measurements (O&M) standard ([Cox, 2007a; Cox 2007b; Cox 2011a; Cox 2011b](https://github.com/ODM2/ODM2/wiki/References)). 
 
 ### ODM2Core Entities ###
 The following are entities in the [ODM2 Core schema](http://ODM2.github.io/ODM2/schemas/ODM2_Current/diagrams/ODM2Core.html):
